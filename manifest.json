@@ -1,0 +1,33 @@
+{
+  "name": "KALM BOI BLASTER",
+  "short_name": "KalmBoi",
+  "description": "Kaplan Studio · Made by Qraxs — Lightweight FPS Blaster",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#141a3a",
+  "theme_color": "#0b45d6",
+  "lang": "tr",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
